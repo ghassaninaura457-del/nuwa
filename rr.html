@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Untuk Rara</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    min-height: 100%;
+  }
+
+  body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #ffe3ec 0%, #ffd1e0 40%, #ffc4d6 100%);
+    position: relative;
+  }
+
+  /* ===== PAGE 1 ===== */
+  #page1 {
+    text-align: center;
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  #page1 h1 {
+    color: #d63384;
+    font-size: 28px;
+    margin-top: 60px;
+    letter-spacing: 1px;
+  }
+
+  #teaseText {
+    color: #c2255c;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+    min-height: 30px;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  #teaseText.show { opacity: 1; }
+
+  #trapBtn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 16px 30px;
+    font-size: 18px;
+    background: #ff6fa5;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(255, 111, 165, 0.5);
+    transition: top 0.25s ease, left 0.25s ease;
+  }
+
+  #trapBtn:hover {
+    background: #ff4f91;
+  }
+
+  .heart {
+    position: absolute;
+    color: #ff8fb3;
+    opacity: 0.6;
+    animation: floatUp 6s linear infinite;
+    font-size: 20px;
+  }
+
+  @keyframes floatUp {
+    0% { transform: translateY(0) rotate(0deg); opacity: 0.6; }
+    100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+  }
+
+  /* ===== PAGE 2 ===== */
+  #page2 {
+    display: none;
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 40px 20px 60px;
+    text-align: center;
+  }
+
+  #page2 h1 {
+    color: #d63384;
+    font-size: 26px;
+    margin-bottom: 10px;
+  }
+
+  .love-space {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #fff0f5;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 25px 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .pixel-heart {
+    display: grid;
+    grid-template-columns: repeat(10, 8.5%);
+    grid-auto-rows: 8.5%;
+    width: 60%;
+    aspect-ratio: 10 / 9;
+  }
+
+  .pixel-heart .px {
+    background: transparent;
+  }
+
+  .pixel-heart .px.on {
+    background: #ff4f91;
+    box-shadow: inset -2px -2px 0 rgba(0,0,0,0.15), inset 2px 2px 0 rgba(255,255,255,0.25);
+    animation: pulseHeart 1.6s ease-in-out infinite;
+  }
+
+  @keyframes pulseHeart {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.06); }
+  }
+
+  .spider {
+    position: absolute;
+    top: 0;
+    right: 22%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: swing 3s ease-in-out infinite;
+    transform-origin: top center;
+  }
+
+  @keyframes swing {
+    0%, 100% { transform: rotate(-8deg); }
+    50% { transform: rotate(8deg); }
+  }
+
+  .spider-thread {
+    width: 1.5px;
+    height: 42px;
+    background: #d68fa8;
+  }
+
+  .spider svg {
+    width: 46px;
+    height: 46px;
+    display: block;
+  }
+
+  .letter {
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 18px;
+    padding: 30px 28px;
+    box-shadow: 0 8px 20px rgba(214, 51, 132, 0.15);
+    text-align: left;
+  }
+
+  .letter p {
+    color: #7a3b52;
+    font-size: 17px;
+    line-height: 1.9;
+    font-style: italic;
+    margin: 0 0 16px;
+  }
+
+  .signature {
+    text-align: right;
+    color: #d63384;
+    font-weight: bold;
+    margin-top: 10px;
+  }
+</style>
+</head>
+<body>
+
+<div id="page1">
+  <h1>Ada sesuatu untukmu...</h1>
+  <div id="teaseText"></div>
+  <button id="trapBtn">click disinii raraa cantii</button>
+</div>
+
+<div id="page2">
+  <h1>Untuk Kamu</h1>
+  <div class="love-space">
+    <div class="spider">
+      <div class="spider-thread"></div>
+      <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#ff6fa5" stroke-width="2.5" fill="none" stroke-linecap="round">
+          <line x1="30" y1="30" x2="12" y2="18" />
+          <line x1="30" y1="30" x2="10" y2="30" />
+          <line x1="30" y1="30" x2="12" y2="42" />
+          <line x1="30" y1="30" x2="48" y2="18" />
+          <line x1="30" y1="30" x2="50" y2="30" />
+          <line x1="30" y1="30" x2="48" y2="42" />
+        </g>
+        <ellipse cx="30" cy="36" rx="12" ry="10" fill="#ff4f91" />
+        <circle cx="30" cy="20" r="8" fill="#ff4f91" />
+        <circle cx="27" cy="19" r="1.6" fill="#fff" />
+        <circle cx="33" cy="19" r="1.6" fill="#fff" />
+        <circle cx="27" cy="19" r="0.8" fill="#7a3b52" />
+        <circle cx="33" cy="19" r="0.8" fill="#7a3b52" />
+        <path d="M25 24 Q30 27 35 24" stroke="#ffb3c9" stroke-width="1.5" fill="none" />
+      </svg>
+    </div>
+    <div class="pixel-heart" id="pixelHeart"></div>
+  </div>
+  <div class="letter" id="letterBox"></div>
+</div>
+
+<script>
+  const btn = document.getElementById('trapBtn');
+  const tease = document.getElementById('teaseText');
+  const page1 = document.getElementById('page1');
+  const page2 = document.getElementById('page2');
+  const letterBox = document.getElementById('letterBox');
+
+  let dodgeCount = 0;
+  const maxDodge = 3;
+
+  const pixelHeartPattern = [
+    "0110000110",
+    "1111011111",
+    "1111111111",
+    "1111111111",
+    "0111111110",
+    "0011111100",
+    "0001111000",
+    "0000110000",
+    "0000000000"
+  ];
+  const pixelHeartEl = document.getElementById('pixelHeart');
+  pixelHeartPattern.forEach(row => {
+    row.split('').forEach(cell => {
+      const px = document.createElement('div');
+      px.className = 'px' + (cell === '1' ? ' on' : '');
+      pixelHeartEl.appendChild(px);
+    });
+  });
+
+  for (let i = 0; i < 15; i++) {
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.textContent = '♥';
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.animationDelay = Math.random() * 6 + 's';
+    heart.style.fontSize = (14 + Math.random() * 14) + 'px';
+    page1.appendChild(heart);
+  }
+
+  function moveButtonRandomly() {
+    const btnWidth = btn.offsetWidth;
+    const btnHeight = btn.offsetHeight;
+    const maxX = window.innerWidth - btnWidth - 20;
+    const maxY = window.innerHeight - btnHeight - 20;
+
+    const newX = Math.max(20, Math.random() * maxX);
+    const newY = Math.max(20, Math.random() * maxY);
+
+    btn.style.left = newX + 'px';
+    btn.style.top = newY + 'px';
+    btn.style.transform = 'none';
+  }
+
+  btn.addEventListener('click', (e) => {
+    if (dodgeCount < maxDodge) {
+      dodgeCount++;
+      tease.textContent = 'ehh tidaa kenaa';
+      tease.classList.remove('show');
+      void tease.offsetWidth;
+      tease.classList.add('show');
+      moveButtonRandomly();
+    } else {
+      goToPage2();
+    }
+  });
+
+  btn.addEventListener('touchstart', (e) => {
+    if (dodgeCount < maxDodge) {
+      e.preventDefault();
+      dodgeCount++;
+      tease.textContent = 'ehh tidaa kenaa';
+      tease.classList.remove('show');
+      void tease.offsetWidth;
+      tease.classList.add('show');
+      moveButtonRandomly();
+    }
+  });
+
+  function goToPage2() {
+    page1.style.display = 'none';
+    page2.style.display = 'block';
+
+    const letterLines = [
+      "i always love u, i always do.",
+      "aku paham si kenapa mesti harus di pertemukan sekarang, mungkin Tuhan ngelindungin kita aja dari mereka mereka, karena emang dulu posisi nya kita bener bener ga sepantes itu, tapi sekarang kita pantes kok, kita bener bener di pertemukan di waktu yang pas banget.",
+      "ini beneran kalo aku lanjut bakal nangis, udah deh yang panjang bakal buat nanti aja, kalo di terusin nih gakuat si jujur, karena masih sampe sekarang ga nyangka banget demi.",
+      "love u ya rara."
+    ];
+
+    letterBox.innerHTML = letterLines.map(line => `<p>${line}</p>`).join('') +
+      '<div class="signature">— with all my love</div>';
+  }
+</script>
+
+</body>
+</html>
+
